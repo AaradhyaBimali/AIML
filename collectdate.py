@@ -7,8 +7,7 @@ if not cap.isOpened():
     exit()
 
 directory='image/'
-if not os.path.exists(directory):
-    os.makedirs(directory)
+
 
 os.makedirs('image/XYZ', exist_ok=True)
 
